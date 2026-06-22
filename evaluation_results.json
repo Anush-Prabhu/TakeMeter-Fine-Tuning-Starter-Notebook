@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 0.6774,
+  "finetuned_accuracy": 0.6452,
+  "improvement": -0.0323,
+  "test_set_size": 31,
+  "label_map": {
+    "practical_cert_advice": 0,
+    "evidence_based_comparison": 1,
+    "unsupported_cert_claim": 2,
+    "cert_hype_or_gatekeeping": 3
+  },
+  "model": "distilbert-base-uncased"
+}

@@ -1,0 +1,563 @@
+id,text,label,source_url
+1,"CISSP actually helps you get interviews, but that’s about it. You need experience to get offers. Cybersecurity is also extremely broad so it really depends on what you want to focus on to pick specific certs.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+2,"Security+ and CISSP are go tos for cybersecurity. CCNA is also useful for networking, but not going to be as focused as security+ would be",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+3,"If you have practical skills in IT first then I would recommend focusing on:
+Security+ if the job requires it
+Anything that is actually performance based that actually tests your actual skills in said technology and capability.
+If you do not have practical skills in IT you should fall back and actually learn about IT before trying to secure it. You need an IT foundation before you hop into security.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+4,"Depends on the region.
+Haven't seen CCNA listed once, I'm pretty sure I'd have to do explaining.
+Sec+ seems to be well known.
+Is it better? Probably not. But I'd guess I'd do neither for knowledge gain and more so to prove I have knowledge",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+5,With people saying get CISSP are forgetting to tell this person that they will need to provide proof of working in a field that relates to the 8 domains. This isn’t some cert you can just study and pay for. Certs look really good on paper and will help get the interview. Your experience will get you the job.,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+6,"I refrained from trying CISSP because I was potentially short 6 month.
+And I've done a masters and been in the field.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+7,"Start with beginner certs: Security+ and CC/SSCP, maybe even A+ if you take the route I did (Help Desk at university if they offer it), then eventually move onto more advanced, specialized certs when you have some courses and/or experience under your belt: Pentest+/CEH, CISSP, etc. Happy to answer any questions you have, best of luck!
+Edit: I agree with everyone suggesting beginner network certs, as networking knowledge is important for all areas of cyber.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+8,I would argue SSCP is not a beginner cert. The course material is more technical vs. policy/procedure compared with CISSP but it’s still an immense amount of material to learn. I say that as a CISSP who originally started down the SSCP path.,evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+9,"You clearly haven't read the Linkedin/glassdoor/whatever job sites adverts for an entry level position.
+An exact line - 'Industry related certifications such as CISSP, CEH, Security+ are advantageous'.
+Those 3 certifications are not even in the same task set.",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+10,"CISSP actually helps you get interviews, but that’s about it. You need experience to get offers. Cybersecurity is also extremely broad so it really depends on what you want to focus on to pick specific certs.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+11,"OP hasn't even started college yet, so CISSP is fully out of the question.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+12,"Also, IL level 3 (CISSP covers) is a requirement for many contracts. So consider what contracts the companies may have with their customers and be sure to have those. You can be a wizard, but the requirements for the contract are how you get through the door.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+13,You need 5 years of work experience before you can be CISSP,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+14,4 with Security+,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+15,CISSP was a snoozefest of a certification. The experience requirements are also broad enough to allow any technically adjacent position to qualify.,cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+16,"What is the easiest cert out of CISSP, CCNP, CCSP, and SecurityX, I’m noob and my schooling has different options",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+17,So aggressive. I think the person was just saying that the CISSP is the only cert that 'are actually worth it' and not necessarily recommending it to OP.,cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+18,"I’d recommend taking a look at Paul Jeremy’s certification roadmap. Because you’re starting school with zero experience take a look at some of the beginner level Certs to really get an idea of what type of cyber domains you’re actually interested in studying.
+Ultimately, cybersecurity certifications won’t really help you get a job (only helps you get past HR filters). If I were you, I’d focus on getting internships and participating in industry events (e.g. CTF’s, conferences) to get a feel for what you actually want a career in since there are so many different domains in the cybersecurity realm.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+19,"Security+ and CISSP are go tos for cybersecurity. CCNA is also useful for networking, but not going to be as focused as security+ would be",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+20,I would argue you get way more benefit from ccna than sec+ in both potential jobs and knowledge.,evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+21,"Depends on the region.
+Haven't seen CCNA listed once, I'm pretty sure I'd have to do explaining.
+Sec+ seems to be well known.
+Is it better? Probably not. But I'd guess I'd do neither for knowledge gain and more so to prove I have knowledge",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+22,"Security+ is the basic security certification offered by CompTIA, a vendor agnostic agency. CCNA is the Cisco Certified Networking Associate, it is based on the Cisco operating system, but does provide very good networking knowledge",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+23,"Security+ if you're brand new and need the basics. OSCP for pentesting. Practical DevSecOps (CDP/CAISP) for AppSec/DevSecOps. CISSP/CISM for security leadership and management roles, not early career. Avoid pure MCQ certs like CEH, they look fine on paper and teach you very little.
+Gonna be real with you, ""worth it"" is the wrong question. The right question is worth it for what role? Because someone going into pentesting and someone going into AppSec are basically in different professions. The cert that makes one person hireable is irrelevant to the other.
+I've seen people stack four certs and still struggle to explain a basic OWASP Top 10 finding in an interview. And I've seen someone with one solid hands-on cert walk into a role because they could actually demo the skill. The cert is just the door. You still have to walk through it.
+So here's my honest breakdown by path:
+Starting out (any path): Security+ is a reasonable first cert if you're completely new. It gives you the vocabulary and baseline concepts to stop feeling lost in conversations. That's about it though. Don't expect it to get you hired on its own. Think of it as your entry ticket, not your destination.
+Pentesting/Red Team: OSCP is the real deal. Hard, hands-on, and you genuinely cannot Google your way through it, which is exactly why hiring managers trust it. CEH though? Skip it. Expensive, multiple choice, and most practitioners will quietly judge you for having it without anything else to back it up.
+AppSec/DevSecOps: This is where the traditional cert market genuinely fails people. OSCP won't help you here, CompTIA doesn't touch it. If you're going into secure pipelines, container security, shift-left stuff, look at Practical DevSecOps. Their CDP and CAISP certs are built specifically around this lane and are lab-driven rather than MCQ-heavy. Smaller name than CompTIA but more respected by people actually hiring for those roles.
+Management/Leadership track: CISSP and CISM are legitimate but they belong later in your career, not at the start. These are for people moving into security leadership, managing teams, or owning risk decisions at an org level. Chasing them early without the experience to back them up usually shows in interviews.
+One thing I'd avoid regardless of path: anything that's purely multiple choice with no lab component. If you can pass it by memorizing a dump, it's not teaching you anything an employer will actually care about.
+What's your target role, or are you still figuring out which area of security interests you? That answer changes the entire roadmap.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+24,"Well cybersecurity is a big field
+For red teaming or the offensive side
+Good certs for HR are the following
+OSCP <-- really good not beginner friendly though and its expensive
+CEH <-- also not bad, its good for HR and not a difficult cert
+Security+ <-- surprisingly this is good for HR too its very easy to study and get... it ""alone""
+Pentest+ <-- slowly getting traction in HR
+Hackthebox certifications like CPTS, <-- also getting traction slowly but HTB is mainly good for gaining skills.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+25,I agree with everything but CEH. It has massively fallen off. The last DoD 8140 has it as a “basic proficiency” certification for some roles.,evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+26,"I love employees with ccna, security+ and rhce/lpic, even on senior candidates.
+They will have the basics ironed out which is very important and will allow you to branch out to the path you want to pursue.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+27,"It really depends on what direction in cybersecurity you’re aiming for. There isn’t really a single cert path that goes cleanly from basic to advanced for everything.
+For general foundations, things like Security+ are still pretty common starting points. After that people usually branch into cloud security, pentesting, DevSecOps, etc.
+One thing I’ve noticed though is the cert itself matters less than whether it actually teaches practical skills. Some certs are very theory-heavy. Others (like some of the Practical DevSecOps certs) focus more on hands-on labs and real pipelines, which tends to translate better into actual job skills.
+If you’re choosing, I’d prioritize certs that make you build or break real things, not just memorize exam objectives.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+28,"A stack of SANS certs or an OSCP is well regarded, and generally demonstrates that folks can pass my org’s technical assessments. The rest are just trivia.",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+29,"SANS demonstrated a well funded training budget from previous org.
+I would argue that their cert themselves does not guarantee competency.
+I would agree with you on OSCP.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+30,"it depends on the path that u want to go in
+for pentesting i suggest OSCP its the more advanced and nice cert it cover many things like :
+active directory
+web pentesting
+network pentesting",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+31,"I truly hate the direction OffSec has been headed for the past several years now, it seems like every year they just bump up the prices and bundle more useless crap into the cert without meaningfully improving the quality of their training... yet I got my OSCP and OSWE 7-8 years ago and they have both paid for themselves, even at today's prices, SEVERAL times over. There are definitely better certs in terms of content quality, depth and even difficulty, but none of them will even come close to opening as many doors, except for the CISSP.",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+32,"Honestly, sign up for hack the box academy. Their material is really good and they leverage their CTF platform to create practical exercises throughout all their courses. Their CPTS course is quickly surpassing OSCP as the go to offensive cert (from what I’ve heard in my circles). They have content for all domains.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+33,"I find the hack the box certs to be very worthy, the exams require a ton of hands on work which is unlike some other certs. CPTS or CWEE particularly are solid. There are some entry level certs from them too.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+34,"All depends on what you're going into/interested in. If you want to do compliance work then you'll have certifications which are mostly multiple choice just due to the nature of the content.
+If a cert is related to the appsec/pentesting path and is mostly multiple choice I would steer clear. CEH used to be this way, not sure if it is now",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rie39f/which_cybersecurity_certifications_are_actually/
+35,"Cybersecurity isn’t entry level. Understand that first and the rest gets easier.
+I’m not particularly familiar with how Sec+ works across the pond, but in the US, it makes you eligible for government jobs. Opens the door to many jobs most people aren’t qualified for because of it. That being said, your first job will 95% of the time be a help desk position, so I would first get my A+, get a help desk job, stay there for a year or two while getting the Net+ and Sec+, then applying for a different role. If you happen to land a job with a company that has their own security team, I would network with them and let them know you’re interested in getting on with them eventually, and what they recommend your path be.
+Again, cybersecurity isn’t entry level. You need a solid 3-5 years experience to get your first cybersecurity role (and 3 years is still really ambitious). Get your IT career started before trying to focus on your cybersecurity career",cert_hype_or_gatekeeping,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+36,"The problem is that my university courses and degree are about cybersecurity. I know it's hard to get a first job into cyber, but I have basically only an introduction of dev, network etc..., I can't apply for dev positions with this degree : all IT/dev profiles would be better for those jobs.
+For a helpdesk position I will not be accepted either, the advertisements are looking for candidates with 2 to 3 years of studies, a bachelor's degree maximum. Engineers who have a master's degree are refused because they are overqualified (companies don't want to train someone who will move to a better position asap)",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+37,"I thought I wouldn’t qualify for helpdesk either because I have no finished degree, but not all companies are the same. The fact that I had A+, Net+, some Microsoft certs and the ability to sell myself got me an internship that’ll turn into a job once the internship ends. Around that time I will have finished my degree so if by some chance they decide not to keep their word, I know I’ll find a helpdesk job elsewhere.
+I would say that even though I’m helpdesk, I’m also learning a lot about cybersecurity. It’s honestly just overwhelming how much there is to learn in that field. As I’m going through Microsoft’s secure scores, I keep learning about more and more topics. It’s nice to see CCE, CVSS, ASR and other security related topics in the field. Also did a phishing campaign. It’s relatively easy stuff but experience it what gets you into cybersecurity. One step at a time, first you should lay a good foundation first. I would argue that Net+ is also very important for your cybersecurity career.",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+38,"Unfortunately  as others have noted entry level cyber roles are as plentiful as the chances of the Queen coming to dinner this evening at Buckingham. 
+That said and given your location (I know the job market a bit over there) your best bet is still the CompTIA trifecta and some experience. And while gaining that experience potentially moving up the ranks with the CySA+ and Pentest+. And an ITIL foundations certification as well. But that all depends on if you are in the UK or Europe proper. The UK loves CompTIA and created ITIL. Europe proper likes CompTIA but doesn't place nearly as much emphasis on it. 
+All of this is because 'Cyber' is really just everyday IT with advanced tooling and skills. And you have to understand the basics or else how can you attack or defend what you don't understand?
+My advice would be dependent upon your skill level in foundational IT but the trifecta and experience are my standard recommendation. 
+Also look at this to build some real red and blue team skill inexpensively.",cert_hype_or_gatekeeping,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+39,"Security+.
+I’ve not taken CEH but from what I hear from people on this sub its a joke and only valuable because of Dod compliance",cert_hype_or_gatekeeping,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+40,"CEH is a joke. Nobody really takes it serious in the states because you don’t really learn how to hack anything. Start with your A+, you are not going to start cybersecurity from the get go.",cert_hype_or_gatekeeping,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+41,"have no idea what hiring is like in your country, but experience is typically king anywhere you go. I see that you're a student so I'd try and attain an internship during your studies so that you can have some semblance of experience on your resume. Academic knowledge is good, but your studies aren't necessarily akin to what you will find in a real, enterprise environment, which is why doing things like personal projects and getting work experience is super important. Certifications will only get you so far by themselves.
+Regardless, the bare bones certification of choice is the Security+, but you should really think about what you actually want to do. I get that you have all these ideas in your head but it is entirely impossible to be competent at both red and blue team so early in your career. That takes years and years of knowledge and work, and even then, the field is constantly evolving along with the attackers techniques, so it is quite frankly impossible to be on top of everything. I would target something like a SOC role if I were you. BTL1 is a great cert for that as it's a practical exam and not rote memorization. I'd also recommend hopping on platforms like TryHackMe and doing some modules there so that you can get some exposure to some tools of the trade. I've seen SOCs that hire people right out of school. but these roles are super competitive. Try for other roles like NOC or even help desk if you can. Research what certifications employers look for through the job postings in your country. Best of luck.",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+42,"It depends on your background. But to start, I suggest you to take CompTIA security+. It will provide you a lot of core knowledge, necessary to understand how things work. You’ll also need a good understanding of network and TCP/IP",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/1e6cy94/which_entrylevel_certification_for_cybersecurity/
+43,"I started learning cybersecurity from scratch around 6-7 months ago. I’ve done Comptia Network+ and I’m taking Security+ next week. From my previous research security+ is essential yet from my experience knowledge from network+ is basic you NEED to know. I don’t know if cert helps, but I decided to do it since I learned it anyway.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+44,"I'd argue CCNA is better than Net+. It has more market recognition.
+For everyone saying CCNA is Cisco only, have you actually taken it? It's still so general, it's 90% general networking (like net+) and 10% Cisco only. It's really like a Net++",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+45,"The problem is cyber security is nothing to start out with. Usually you have Helpdesk and sys admin experience and then you move to security. So IMO Sec+ , CCNA, some cloud foundation one ( be it Azure or Aws, but Aws is preferred usually) , get the needed experience and then get CISSP. If you get your employer to pay for it, look into sans / giac",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+46,"It IS a requirement for certain jobs, a lot of which are fedgov jobs particularly DHS and DoD. Net+ (or CCNA) and Sec+ help create a solid foundation. Depending on what you concentrate on, you’ll choose a more specialized approach.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+47,"I’d say the CC from ISC2 for several reasons:
+it’s totally free
+it gets your foot in the door at ISC2, which has given me some of the best professional connections of my career
+IMHO, it slightly edges out the Sec+ in content
+edit for transparency I hold the CISSP and am an active participant in ISC2 things. I have had input (however small) on the direction the industry is going and what is relevant to entry level practitioners like many other ISC2 members. This level of care is what I think makes the CC the most relevant entry level cert.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+48,"Glad to see the CC on here, i took both and would agree. The CC is more well rounded. I also have been seeing it show up more on job postings.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+49,"$50/year for the CC.
+It’s not worth it due to it being a low-level cert",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+50,"Comptia a+
+Networking+
+Security+",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+51,"Network+ Learn basics of got code in a widely used language Security+ Linux+
+Desperately find any IT job you can to start.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+52,"I’m starting out and I had minimal computer knowledge, I personally have CompTIA ITF+, Network+ and INE’s Junior Penetration Tester. I feel like all of these have given me a good foundation to begin studying for Security+ so I would recommend those!",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+53,PCNSE and CCNA worked for me.,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+54,"Go through CompTIA courses. Network+, A+, Sec+.
+Overall cybersecurity requires you to understand all the technologies in each layer and how they interact with each other. Furthermore, if you gain knowledge regarding applications as well as attacks and defenses there you'll be golden. AppSec is the hardest topic for me.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+55,"Check out the CHA, certified hacker analyst from www.isecom.org. It's been used as cyber basic training for NATO cyber command and is the graduating certification exam for www.hackerhighschool.org. The courseware is online for free at Hacker Highschool and covers all you need in your basics and more.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+56,"(UK based here) I don't know if it helps but in the same boat wanting to start out with getting into the field - I've found an NCFE Level 2 in Cybersecurity course, studying online. These can be funded too depending on circumstances. I've done NCFEs in other subjects and they're not terribly difficult or time consuming but are a solid platform to build on as an adult learner who might be new to something.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+57,"Honestly I’ve found the Google course on coursera incredibly helpful. I already know a lot about the material, but the way it’s presented and broken down has really helped fill the patchwork knowledge I’ve gained by just self-teaching. It also will prepare you really well for Sec+, plus open some extra doors. If you’re a true beginner it’s a great place to start, even if you’re just a junior sysadmin (like my role), it’s incredibly helpful. 
+I’ve found a lot of the time figuring stuff out is enough to move upwards, but now that I’m getting more theory, it helps strengthen my weaknesses when it comes to completely understanding, rather than just being able to fix things by googling/guessing ",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+58,"For starting in cybersecurity, try the CompTIA Security+ certification—it’s good for beginners. You can find free courses on sites like Coursera or Udemy. The Certified Ethical Hacker (CEH) is another useful option.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+59,"Looking for Advice/Guidance on my Curriculum
+I'm currently enrolled in a cyber program, and am finding it challenging (mostly with my time and how much effort I should put in). I hyper focus on everything and it took me 3 months of 20+hrs a week just to get through the IT Essentials. I took notes on every little detail, and was later told the CompTIA A+ cert wasn't needed for a cyber career, so I finished that off and moved onto my Linux course - I didn't go for the A+ cert.
+I was hoping those currently in the industry could give me some advice about my curriculum and where I should really focus (I mean the hyper focusing, notes, labs, the whole shebang), and which parts I can learn but in a more casual way (not sure how to word it). The course is supposed to take 6 months, and I'm only on the 3rd chapter of the Linux Essentials on month 4... I can obviously extend, but the longer I take, the more it costs me in labs and materials and my budget has little to no wiggle room. Any help or advice anyone has, I'm very happy to receive.
+Thank you!
+
+Curriculum
+IT Essentials - completed, didn't go for the cert (good or bad idea?)
+Linux OS Essentials - on chapter 3 of 17, it takes me about a week per chapter because I'm trying to complete external labs, got Linux on a VM (Fedora), testing things out, etc. Stuck on Regex at the moment and struggling.
+Python Essentials Part 1
+Intro to Cyber Security
+Cyber Essentials
+Intro to Networks
+Networking Essentials
+PenTesting and Security Reporting
+Ethical Hacking
+Cloud & Security Essentials
+CISSP Capstone
+Is this missing anything I should take externally?",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1ejcbi0/best_certificate_courses_for_starting_out/
+60,"I'd say look more for Security+ or Splunk core power user cert. If you have a .edu you can get a solid monthly price for hack the box, too.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+61,"Security+ is a waste of time if you just want to get into being a T1 analyst. I did sec+, now its expired. Waste of time and money.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+62,"I can't believe a lot of people downvoted you on this. These comptia fanboys are insane hahahaha. 
+I always have the mentality of ""just get good"" and sec+ is the very opposite of that. It's just an HR filter and in this day and age, none of that really matters. If you want a job, the best bet would be to start talking to people and letting nepotism do the work. And how would you go about talking to people? Join CTFs and spam labs to impress them.  Get certs that actually test you skills. HTB's CDSA is a good example. Not that valued by HR but very respected by the people in the industry. Be so good to the point that those HR bs doesn't even matter anymore. People will just naturally flock towards you.
+So many beginners cry about not being able to get a job, but when you ask them what their experience is, they say sec+ and the google cybersec cert. Like bro, you can't even triage a disk or filter siem logs. How would you expect someone to hire you? No one cares if you can explain the TCP/IP stack in less than 5 sentences. If you can't do the job, you're out.
+It's a hard pill to swallow but the industry is very competitive and sec+ just doesn't cut it. Sure you'll probably land an interview with HR but what about after that? People forget that HR has little to no knowledge of what we do. Why are they your basis for what you should get? ",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+63,I have used try hack me but want to choose a practical certification before sec+.,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+64,he's kind of right; skip sec+ and go straight to cysa+,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+65,"i have BTL1 and SAL1. i have read from other people CCDL1 and TCM PSAA are the best. which one is the best? i cant tell. i have CCD, so i wont be surprised if CCDL1 is the best entry level practical certification.
+you cant go wrong with any of these. all are good.
+Best regards",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+66,I have general Cybersecurity Certification such as Google Cybersecurity and other fundamental teaching certs. But am confused when come to this. As for experience general teach fundamentals or theory but they teach practical. So whats your opinion.,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+67,Google cybersecurity is not a cybersecurity cert,cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+68,"The thing that would tip it for me is whether the cert covers cloud and AI-based threats, because that's what SOC teams are increasingly hiring around and most options at this level skip it entirely. CCDL1 maps to NIST NICE and covers the full investigation workflow including those newer threat areas, which depending on your job market might carry more weight than the cert name alone.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+69,"Personal preference. Out of those take blue team level 1 first. Then start working towards a more advanced one: CDSA, PSAP, or CCD2 (my preference is CDSA). I am aware not all of these have a ton of HR clout but it’s good for the skill development which you need to do the job and pass an interview.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+70,Is BTL1 > sc-200 Microsoft ?,evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+71,"the sc-200 is pretty useless; bunch of microsoft memorization lol
+btl1 all the way",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+72,"Go for ISC2 CC. It’s free ($50 for the badge afterwards) and is incredibly well made for entry level learning. Given that you have to take it in a test center locally and they basically pay for it means it’s legit also for employers.
+In terms of platform, hackthebox is decent if you want the red/blue team path - they also have practical certs at a reasonable price. Better than most tbh since they’re practical and that goes a long way as a beginner.
+Nota bene: Stay away from CEH due to the org behind it - Reddit knows.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+73,A+ > Network+ > Security+.,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+74,"Cyber security is a vast field. You could start with Tryhackme and hackthebox. You could also use free resources like Cisco NetAcad (these are badged courses).
+You could also look at the ISC2 CC study resources and exam, although there is a annual certificate membership fee to pay. This cert is a entry level cyber security cert, however I do not believe it's an entry level IT certification.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+75,Someone I know got a job purely on doing lots of Tryhackme.,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1rsgiet/which_is_currently_the_best_entry_level/
+76,"Hi everyone,
+
+I’m currently a student who just finished my diploma and is now pursuing a degree in Cybersecurity. I’ve been thinking a lot about entry-level jobs, and when I search for roles like SOC Analyst, Cybersecurity Analyst, or Junior Pentester, I notice that many of them require a lot of certifications and skills.
+To prepare myself, I’ve made a list of certifications I’m considering:
+CompTIA Security+
+CompTIA Network+
+CompTIA Linux+
+CompTIA CySA+
+CompTIA Pentest+
+eJPT (Junior Penetration Tester)
+
+This is just my list, and I realize I probably don’t have time to take them all.If there are any certifications you’d like to suggest adding to (or removing from) my list, I’m completely open to it!. I want to filter them down to the must-need certifications that will give me the best shot at landing an entry-level job.
+Right now, I’m focusing on studying for the CompTIA Security+ because I’m sure it’s a critically important certification for beginners. I believe it’s necessary and will serve as a solid foundation, so I’m determined to secure this one first.
+My main goal is to become a pentester, but I know even for Junior Pentester roles, a lot of knowledge and skills are required. I’m willing to put in the work, but I need help prioritizing the right certifications and skills to get started.
+However, my main question is: What should I take next? My primary goal is to crack entry-level jobs. I just want to grab something first to get my foot in the door, and after that, I’ll focus on climbing to higher levels. So, which certifications are must-haves or highly recommended for landing these roles?
+On the other hand, I’m also planning to:
+Gain hands-on experience through labs and projects.
+Improve my coding skills (Python, Bash, etc.).
+Build a strong understanding of networking, Linux, and tools used in the industry.
+But I’d really appreciate your advice on which certifications to prioritize after Security+ to maximize my chances of landing an entry-level job. Should I go for Network+ next? Or should I focus on something more specialized like CySA+ or Pentest+? Or maybe even eJPT for pentesting roles?
+Let’s say I have a degree, Security+, Google Certified Cybersecurity Professional, and hands-on skills—do you think that’s enough to get hired? Or would I still need additional certifications or experience to stand out in the competitive job market?
+Thank you so much in advance for your guidance! I’m eager to learn and ready to put in the work, but I just need a little direction to make sure I’m on the right path.",practical_cert_advice,https://www.reddit.com/r/ITCareerQuestions/comments/1iezvu7/which_cybersecurity_certificates_should_i_take_to/
+77,"You’re just CONSIDERING those certs? Get them. You’re expected to have also competed in numerous CTFs, written several dissertations, had an extensive GitHub, and hopefully you’ve been networking. And with that…you MIGHT be worthy enough to get a help desk job",cert_hype_or_gatekeeping,https://www.reddit.com/r/ITCareerQuestions/comments/1iezvu7/which_cybersecurity_certificates_should_i_take_to/
+78,"Based on your outline, I would suggest/advise going to WGU for the Cybersecurity degree; you'll get most of those certs just by going through the program. In the meantime, get yourself a helpdesk job while you're in school. You need practical experience in a production environment. As you can, network and once you get the Sec+, start looking at the SOC roles. From SOC you can move over to red/blue team and with experience there, you can be a pentester. Keep in mind, this is a multiyear path.
+
+And of course, do the tryhackme or hackthebox stuff. You can also check out The Cyber Mentor, great JPT training and certification paths. Ultimately you'll want to go for something like the OSCP from OffSec. Map out a plan and work towards the goal.
+
+Edit: Caveat here, WGU is very self paced and purely online. If you have the discipline, you can get through that quickly. There are resources to help if you're struggling, but it's not like going to a brick and mortar where you have classmates and such that you can work with for help.",practical_cert_advice,https://www.reddit.com/r/ITCareerQuestions/comments/1iezvu7/which_cybersecurity_certificates_should_i_take_to/
+79,"Just as long as you are aware the 3 jobs you listed aren't considered entry level, your path is pretty good. Be sure to take advantage of internship opportunities and/or find a role in help desk while you finish your degree. It will give you some real world experience. Also maybe check out hackthebox to help bolster your skills.",practical_cert_advice,https://www.reddit.com/r/ITCareerQuestions/comments/1iezvu7/which_cybersecurity_certificates_should_i_take_to/
+80,"Learn how the hell internet works!! Learn about networking, OS, scripting, and how to use google search. Use CISCO skills for all platform to learn skills. Once you think you are on track, start building your portfolio with projects based on SOC or GRC .Use Tryhackme or HTB to learn about tools or technologies that SOC use. Most of the tools such as Splunk, QRadar, Sentinel etc. has free trial option (don't forget to cancel your memberships). Get CompTIA Sec+ or ISC2 CC certifications. Make sure your LinkedIn and Portfolio looks presentable. Keep applying for jobs, and never stop learning. Good luck!",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+81,"That’s what I want to learn, As In why asked about the sites! On CISCO they have intro to cybersecurity, networking, python, programming, computer hardware basics, packet tracer, etc. I wanted to know if learning these yes would probably be helpful but could I put this on a resume be considered skills or would they say they don’t recognize the sites !?",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+82,"So to make SOC skills look good in a resume is basically setting up a SOC home lab. Start with setting up a SIEM solution and try to do stuff in your home network with that. Now, based on that solution as a backbone for your security infrastructure, you can implement more around it.
+
+As industry standards are quite expensive to learn and have (splunk, crowd strike, etc) you can do the same things but with open source software such as suricata, wazuh, etc. you'll just have to do more stuff to achieve the same results, but then you'll learn how stuff works from the ground up.
+
+One thing is theory and the other is practice, I know a lot of useless cybersec engineers that are full of certs but know nothing of how to actually implement/achieve set knowledge in the real world.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+83,"They will all be very helpful, HR won’t recognize half of them though. Things they will: CCNA, Azure az-104, AWS SA, OSCP, CISSP, CompTIA pack (A+, Net+, Sec+, Pen+), CEH (don’t waste your time and money). The first three aren’t security but are in demand networking/infrastructure that would be good foundation stuff",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+84,"For SOC, Palo Alto has a Certified Detection and Remediation Analyst certificate. It gets very granular, and it’s tailored for Cortex users, but all EDR is pretty much based on the same concepts and principles. There is a pdf study guide, and you can download and set up your own practice tenant. If you can learn how to use Cortex and investigate/remediate alerts in your own lab, that’s something in your portfolio you can use to demonstrate that you are a self-guided learner, and that you are familiar with EDR.
+
+That kind of thing puts you way out in front, if you’re looking for SOC roles.
+
+https://www.paloaltonetworks.com/services/education/palo-alto-networks-certified-detection-and-remediation-analyst
+
+https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/8/Cortex-XSOAR-Administrator-Guide/Set-up-a-Remote-Repository",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+85,How should one go about building a portfolio on SOC or GRC?,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+86,"Sorry, I’m interested in GRC or Socanalyst.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+87,"For SOC analyst acquaint yourself with sysmon and windows event codes. Also peruse the MITRE ATT&CK to familiarize yourself with techniques tactics and procedures used by adversaries, this should help you spot IoCs. As people have mentioned, set up your home lab with a SIEM so that you can get used to reviewing alerts and events. You can also use DiSA’s free STIG tool to learn how to harden systems. Lastly, currently fortinet has a challenge going on until August called the SHI fortinet cyber range cup, where they give you access to FOrtiSIEM and wazuh. Good luck.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+88,Grc....be good at writing  SOC analyst...be good at coding,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+89,"I wouldn’t say you have to be good at coding to be a good SOC analyst. You should be familiar with reading and interpreting code, but not necessarily developing it.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+90,Yea agreed. I’m a SOC analyst and I’ve never coded. Being able to analyze endpoint and network logs is the main role I’d say. Also being familiar with Powershell and JavaScript is about as far as coding/scripting goes. Edit: there is a bit of coding for automation,evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+91,"Helpdesk is where I started and learned all the basics that allowed me to easily move around IT. Work in helpdesks, and gain as much basics as you can and I can't stress this enough use this to practice talking to people.
+
+Once you can talk a high level business person through a tech problem over the phone while maintaining positive control your golden in security jobs. Talk to everyone and find out what they do in IT and hang around them when you can to learn more areas like networks etc.
+
+For GRC which I've done, it's verbal/ written communication and comprehension. Read a control, find the evidence submitted from the system folks, determine if they meet the intent ( a lot of gray areas sometimes) and be able to explain why a control isn't satisfied.
+
+For SOC, learn to read logs and look for key information quick. Lots of noise in alerts, your job is to get in efficiently, read the alert for what matters, process your run book and move on. I say this, not as a bad thing, but learn to love process and repeatability of the soc ops while dealing with the chaos that is an IT shop.
+
+Lastly, I tell mentees often, don't separate cyber security so much into its own special thing. Security is about applying controls, checking alerts, testing systems etc but it's not alone.
+
+Biggest mistake i see is people going ""I need cyber experience, no....you need IT experience then apply cyber as an overlay to what you know from past experience."" Some of the best GRC guys I know are ex corp auditors fresh into cyber. This is because they know how to read a control and how it should be applied, their skill is their auditor hats from before.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+92,Get a job on the service desk at a midsized company. All the basic certs from comptia. And learn everything you can. Network with the people on their security teams and work your way on the security teams that way. Don’t believe anyone who tells you to just pay for this boot camp or that degree. I work for a large bank and there are probably 20-30 people in IT that I know of with Cybersecurity Masters. None of them are on security teams. All our security teams hire our juniors from our desk and we hire for attitude and willingness to work. We would rather teach you what we know than hire externally and get some random who might know more than you but has a horrible attitude.,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+93,"Honestly hopefully you landed at a role or with a company that allows you some freedom to learn, ask questions, and generally thrive with a ‘growth mindset’…. There is nothing like in the field experience. Im a SOC analyst at a fortune 100, this is my first role, and I’m granted a lot of freedom and given a very intimate space to ask a lot of smart folks a lot of questions. That’s what I’ve found to be helpful.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+94,Working as a SOC intern for free for as long a makes sense. It'll double your first real job offer and help ensure you actually GET an offer. You need traceable experience to get into the job market at a solid starting point.,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+95,"Hack the Box won't help much. The Cisco certs, like the CCNA are at least recognized. CompTIA is a good certification body for entry level certifications. You can also check with ISC2 as well if you're into cybersecurity.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+96,"It’s worth to do the boxes on HTB for example. There are made by penetration testers, which often bring vulnerabilities, which you can find in the wild, into the boxes and you can practice to find them and learn hacking stuff. You can get stucked, you can just find some writeup and follow him. And make notes, it’s worth it 🙂",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+97,"No experience? Do you mean just in Cyber or have you never worked any job in IT. Service Desk is great experience for getting a job in Cyber, especially when reinforced by Certs.
+
+Although sites like HTB are great they won’t necessarily be relevant to the paid work you do. It’ll spend on the role you get, i.e. red team/blue team, SOC vs Pen Test vs GRC, etc.
+
+Don’t mean they aren’t helpful and worth doing, you just got to understand expectations. They’ll look good on your CV and add to your knowledge because in this field you need to know a reasonable amount about a lot of different things and not all of them will be directly relevant to the work you do.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+98,"Only do things that will get you a job!!
+
+Like others have said there is a plethora of stuff to learn on your path to a successful career but for what you want to do and what the hiring team will recognise are the popular skills and certs.
+
+In that I'd strongly suggest just doing S+ and CRISC which are both highly sought after.
+
+Theres a ton of free learning on Cybrary even with a free account, LinkedIn Learning has a ton which you can take advantage of with a free trial or with your library pass if they give you access.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+99,"You should try cyber platforms with learning pathways.
+
+I used rangeforce which was very beneficial to me getting my first SOC role. It provided me practical hands-on experience without ever having a cyber position.
+
+LetsDefend is another platform that has pathways for certifications and other types of cybersecurity roles (e.g. incident response and malware analysis).
+
+Doing several learning pathways will allow you to find your passion in cybersecurity. Abtera.io gave me this insight and really progressed my cyber career.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1dx0ldy/entering_this_field_with_no_experience_just_certs/
+100,"
+CompTIA Sec+, then CySA+",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+101,"Net+ or CCNA —> Sec+ —> CySA+
+
+This is a good baseline mainly because knowing how computers send data and how networks are set up is (in my opinion) paramount to knowing how to secure them.
+
+From here it depends on where you’d like to focus in the field. If you want SOC analyst roles then for some hands on practice tryhackme and TCM security (specifically the SOC course) will give you good exposure.
+
+If you want to focus in cloud then pick a vendor and start learning their platform. AWS for Amazon has the lion share of the market. Microsoft Azure is also good. There is google cloud as well. You can look at certain jobs on linked in pertaining to cloud and see what they are looking for.
+
+You could also go cyber threat intelligence analyst. That involves a lot of researching on cyber threat actors, their TTP’s and learning how they affect [insert client here]. I think it’s an easier way to get into the field overall because it’s less technically difficult than the other roles I mentioned.
+
+There are plenty other roles too",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+102,Sec+ and Net+ are good starting points and from there you can go a number of routes. Highly recommend cloud Certs like AWS or GCP like you’re thinking because those are always in demand. CySA+ or CASP+ are good mid tier certs while preparing for higher levels like CISSP,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+103,CompTIA Sec+ and SC900,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+104,"
+If you're aiming for a Security Analyst or blue team role, starting with a cert like CompTIA Security+ or CySA+ is a smart move, they're directly relevant and respected for entry-level roles.
+
+That said, cloud knowledge is a big plus. AWS SAA can definitely boost your resume, especially as more companies shift to the cloud.
+
+A good path is to start with a security-focused cert, then add a cloud cert to show you're prepared for modern environments. That balance of security fundamentals and cloud awareness is highly valuable.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+105,"Security+ is a great first step since it’s a well known generalist certification. Then a good intermediate certification would be good. Such as CySA+, or some vendor specific certs. Then get CISSP before diving into whatever area you want.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+106,"
+Take CompTIA A+ and Network+ first. You won't get a cybersecurity job with zero experience, so aim for entry-level IT jobs first. Once you have some experience, get some cybersecurity certifications and apply for cybersecurity jobs.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+107,"
+If you NEED a cert, Sec+ isn’t a bad one to go for, but I’d focus on learning skills rather then going for certs especially at the entry level. I’m personally a fan of the way that TryHackMe introduces new material (even in the free tier), and TCM security also has some good video courses if you’re in a position to spend some money. Building out a home lab can also be a super valuable experience, and a solid resume talking point.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+108,"
+Check with some of your courses. When I got my master's, the school actually listed what certificates related to some courses. That might help you as well.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+109,"Microsoft certs. You are very likely to encounter Microsoft environments going forward. The certs are cheap, studying is at your own pace and exams are on the cheap end.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+110,"It’s great that you’re pursuing a bachelor’s in Cybersecurity since it’s a growing field. If you’re aiming for a blue team role like a security analyst, focusing on cybersecurity-specific certs is a solid start. CySA+ and CISSP are definitely some of the top certs for this area. They cover things like threat detection, incident response, and network securit key skills for a security analyst. So if you want to specialize, those are a great fit.
+
+That said, cloud security is a growing concern for many companies, so taking something like the AWS Certified Solutions Architect SAA can be valuable too, especially as many businesses move to the cloud. It’ll give you a broader understanding of cloud infrastructure and how to secure it.
+
+When deciding where to start, I’d recommend focusing on foundational cybersecurity certs first. Once you’ve got a good base, adding certs like AWS or CompTIA Cloud+ can round out your skill set.
+
+I took a cybersecurity course through Simplilearn that gave me good insights into both foundational and advanced topics. They also offer programs blending cloud security and general IT security, which might be helpful for what you’re thinking Hope that helps and best of luck with your certs",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+111,"Whilst I agree, recruiters will be checking tickboxes and if Security+ isn’t there they could be overlooked.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+112,"And for some reason, the federal government wants IT Fundamentals... but no box for A+ or Net+ to check.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1lbvs5j/certifications_to_take/
+113,"I honestly think the CISSP is more like a bachelors degree than a certification. It doesn’t mean you can actually do the job but it shows that you put in the work to achieve it and it’s a requirement for a lot of jobs.
+
+Not having it is detrimental to your mid/late career but having it does not mean you will get paid more.
+
+The only security cert that I think will actually get you work+money is the OSCP and cloud certs.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+114,"I think you're more correct than others in this thread. There are definitely times the CISSP will get you better pay (HR requirements, etc.).
+
+Because IMO, CISSP is definitely the bachelor's or really just a 101 course to a lot of different security concepts. It really does not show that you can do anything.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+115,"Apparently in the UK it's considered more like a Master's Degree. Not sure I agree, but there you go:
+
+https://community.isc2.org/t5/Industry-News/ISC-CISSP-Certification-Now-Comparable-to-Masters-Degree/td-p/35588",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+116,"I personally think it is as valuable in a blue team role.
+
+Not many blue teamers have the OSCP so you will stand out.
+
+You will have first hand knowledge on how to exploit vulnerabilities which a lot of blue teamers lack.
+
+It will make you more versatile when job hunting.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+117,My CISSP has been helpful with recruiters. My AWS certs have also really helped. All of my certs were paid for by my employer.,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+118,"SANS Certs: Too much for me to ever consider paying out of pocket, but for those who have got them, have they helped? Would you consider spending your own money on them if your company hadn't paid?
+
+Helped me tremendously. I bring my GIAC certs up quite a lot during job interviews and I believe they've been a big factor in getting hired in my last two senior security jobs. Unfortunately they've just increased prices too much for me to pay for their classes out of pocket. I have applied for additional SANS classes through their work/study program though, you volunteer your time and get to take a class at a substantial discount.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+119,"Yeah, $8K+ now.
+
+The cheapest way to do SANS classes is through one of their academic degree programs and use tuition reimbursement if you have such at benefit at your org. They're the same classes but deeply discounted over the retail price. That's what I did. I wasn't able to finish the degree due to some family health problems but I got to do three GIAC certs and they've been a huge boost to my career. SANS updates their class curriculums frequently to reflect what's going on in the industry, by contrast most academic programs are about 10 years out of date.
+
+The other way to get a discount is the work/study program as I mentioned but spots for that are very limited and they get a lot of applications every year.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+120,"I think it depends on what you want to do. Security+ is a good ""general"" cert. CISSP is ""a mile wide and an inch deep"" type of cert. If you want to work in a SOC, then something like SPlunk free training is great to have. I am studying for CISM (Management) right now. I also went and obtained my Master's in Cybersecurity. That was VERY helpful to me in my career. But I also had 20 years of I.T. experience to back it up. This link just came up in my feed. https://www.csoonline.com/article/1314425/5-certifications-that-can-boost-a-cybersecurity-leaders-career.html",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+121,"As terrible as CISSP is, I think that's the certification that gets you the most money. GIAC certifications do help, 100%. Would I pay out of pocket for them though? Very questionable. If I was loaded, yea.
+
+If you had to pick a GIAC certification to spend your own money on though, choose something high in demand like GCIH.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+122,"
+Or if you want to specialize, getting a Graduate Certificate in that specialization will definitely get you more $$$",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+123,"Sure that works. SANS has pretty expensive undergrad/grad certificates, but they're pretty good ROI if you think about it.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+124,"OSCP is the most ""hardcore"" cert and one of the most respected",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+125,I kind of agree. I think it second only to the CCIE (Cisco networking cert) in difficulty.,evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+126,"
+No idea I'm an engineer not in leadership. If I was hiring though, I'd view it as valuable for any role. In order to attack something you need to understand how it works. Red teams can benefit from blue team knowledge and vice versa",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+127,"Very much so. It shows that a defender knows how an attacker thinks, the things that make barriers, the problems they encounter if a file is missing, circumvention techniques, bypasses, lateral moves, credential abuse techniques, kerberoasts etc
+
+Since they're aware, they tend to find novel solutions to detection and mitigation.
+
+It basically weaponises a blue teamer doing this particular cert alongside the CRTP, CRTO etc",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+128,"CISSP got me a 20k pay increase. But I found intangible values as well. My confidence level went up, I got a seat at the Board table every quarter, and people actually listen to what I say now. Imagine that!",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+129,"CISSP is the only one I've had recruiters fixate on. Otherwise I think it's inches deep and miles wide (shallow...lol saw  says the exact same). In retrospect, knowing what I know now, I think it's the only one I'd pay out of pocket for that I wouldn't want to do otherwise.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+130,"Most ""valuable""? For my career, it's been Security+.
+
+I broke into the security world with a Security+ and haven't needed a CISSP until recently. The hardest part about security is the high barrier to entry.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+131,"Wow I thought security + was highly renowned because of its history and government requirement but everyone is either CISSp or OSCP
+
+I’m new as you can tell …",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+132,"Security+ is the baseline for being in the field.
+
+CISSP/CISM/CRISC are most highly revered by HR/management. OSCP/OSCE are most desired by red teamers and gains you major street cred with your colleagues.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+133,The Security+ is basically an entry level cyber security cert. It is probably the most widely recognized cyber cert but any L1 security analyst should be able to pass it easily. I think a fair number of people get it before ever even working in IT.,evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+134,"I currently have:
+
+Sec+
+
+CC (cuz why not)
+
+CISA
+
+CRISC
+
+CCSP
+
+Of those, I think the Sec+ and the CISA were the most ""useful"" for me codifying / translating my experience in other fields into cybersecurity, simply because they were the best known and recognized by recruiters.
+
+The CCSP is the one I'm most proud of.
+
+Of the ones you've listed, I've heard the consensus is:
+
+SANS courses & certs if employer can pay, but not worth out of pocket.
+
+CISSP is the pretty much universally accepted professional cert standard, and worth the money in the same way a bachelor's is (as someone else pointed out).",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+135,"Paid for CISSP out of pocket, don't think it really had much benefit. Previous company paid for GCFA which helped me land an IR Engineer role that pays $20k more than my soc analyst role.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+136,Yea well GCFA is probably one of the flagships along with GCIH. GCFA + CISSP though? You're real marketable.,cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+137,"I found my CISM most valuable as a mid level engineer because it taught me the business perspective of cyber which is all risk mitigation.
+
+Grasping this concept makes it easier to pitch projects and improvements to executives and speak their language.
+
+Now what employers find most valuable are certs with recognition ala CISSP, Cisco whatever because they’re well marketed and semi difficult not because they promote the most qualified candidates. Companies say find me cyber guys and recruiters know who to look for.
+
+The cert that you’ll find most valuable is what you wanna do for your career, I like money and tech so GRC and knowing engineering has paid dividends. If you wanna solely stay engineering then shoot for the most technical certs from different vendors so you’ll remain employable in a wide variety of industries.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+138,"CISSP, GCIH, CCSP.. now days the Azure Security is highly recommended as well.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+139,"Cissp, it sets me apart from most candidates and HR knows what it is.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+140,"To an employer? GPEN, sec+, pentest+ To me? Vhl advanced/pro",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+141,"Value in terms of HR liking it? Obviously CISSP. Most valuable course I've ever taken in terms of actually learning things that were relevant and practical? CARTP hands down. Cloud exploitation is the new ""thing""",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+142,"Security+ of course lol. Lots of organizations hiring just care that you have a cert and experience.
+
+If you're looking for high level roles, I'd probably shoot for the CISSP. Start looking for a very high paying job the minute you get it if you don't get a significant raise. Otherwise, if you're planning on staying, why bother.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+143,"How do you get experience without even a cert, I have an MS in CS and Im getting ghosted by entry level jobs. Would my masters plus the Network+ help me land something? I never got a help-desk job, I was too busy trying to get good grades like an idiot",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+144,"You need to network, make friends, lower your expectations and apply to everything IT related. Realistically in this job market if you continue applying to dozens of jobs every day, you'll eventually land an entry level role in around 1-2 years.
+
+No one cares about your masters degree in this field unfortunately. But, that's not entirely true once you gain several years/decades worth experience, then your masters degree may be worth value when applying to high level CISO roles as an HR check off list.
+
+Good job on your masters, it's not entirely worthless. It's just worthless right now.",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+145,"Thanks for the encouragement... I already applied to most the on site / hybrid jobs within a 50 mile radius it seems. There aren't that many, like 150 apps over the past year. But its not that simple sometimes, say applying for a data analyst job at a health care network, the online application has a dropdown, asking stuff like 'how many years of Salesforce experience do you have' and if you select less than required (say, 4) then it kicks you out of the application. And other times they are just scanning resumes with AI for keywords. I have friends in IT, just not very influential ones apparently haha",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+146,CCNA. Hands down.,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1bixs2y/which_cybersecurity_certifications_if_any_have/
+147,"FUCKING! FACTS!
+
+I paid out of pocket for all my certifications and bootcamps for 3/4 certs I have.
+
+CISSP: exam - $749, bootcamp ~$3.5k
+CCSP: exam - $599, bootcamp ~$3k
+AWS-SAA: $75 (discount), no bootcamp
+
+I paid for all that shit myself out of my own pocket, including membership fees.
+
+Sec+ was paid for by the job I had at the time, plus bootcamp. I paid nearly 8k just to get certs in 1-fucking-year...
+
+Tis bullshit that companies want certifications but yet they don't want to maintain them. I plan on adding all that shit in there with every pay raise/offer I get. If they ask why, I will seriously just say, ""Because you wanted the certs I have, I am accounting for the cert price, bootcamp, and membership fees""",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+148,"I 100% agree.
+
+CISSP is the only cert I’d say which has a solid ROI as it’s pretty much guaranteed to be on most high paying job descriptions.
+
+My orgs used to pay for my SANS courses but I actually know a few people who have paid out of pocket for them. As great as they are, they are 100% not worth the cost.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+149,"That's great! Good work - and it'll be worth it in-time as you progress. The positive about the high costs is that it weeds out the average Joe trying to get the cert like with a low cost Google cert.
+
+I have some Cloud SA background and general cybersecurity and looking at CISSP and CCSP as well. What was your reasoning for getting both - I assume you have some focus on Cloud Security? Which one did you do first? After getting the first cert (CISSP or CCSP) it felt much easier getting the 2nd one due to the significant overlap?
+
+Lastly - I've heard mixed reviews about CCSP - did you find the difficulty similarly as hard as CISSP but lesser number of domains covered or did you find CCSP a bit or quite a bit less difficult than CISSP?",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+150,"Computer Forensics maybe ethical hacker
+
+However I have no IT work experience. I've been told to get my 3 certs and look ta the CySec+ cert afterward. Also been told I to get the experience I need I have to get those first 3 certs and get an IT job with a corporate setting to get started.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+151,"My recomendation would be Comptia A+, CCNA, Comptia Security,Comptia Cysa+, (THM SAL1 or BTL1) and CCD.
+
+For ethical hacker. Comptia A+, CCNA, Comptia Security, (THM PT1 or PJPT or EJPT), CPTS, OSCP.
+
+Note: remember pentesting or ethical hacker has 10 times less jobs than DFIR. also it s harder to enter as a begineer.
+
+Best regards",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+152,"For foundational paths Network + is better as it is more general. CCNA is better for people that want to focus in network security, specifically in Cisco shops.
+
+Remember the information gained comes from self study and research, as well as experience, so honestly Net+ has a wider but shallower focus and can be easier to achieve. Passing the test is not necessary to gain the information, so if it’s just information pursuit no test is necessary.
+
+But as far as HR is concerned CCNA might be considered slightly more favorably to hiring managers that recognize it, but Net+ is SLIGHTLY more likely to be recognized. The difference either way is negligible for the resume",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+153,"I think CCNA security is for network security. am i mistaken?
+
+I agree Net+ is easier to achieve. but CCNA will lead you to work with simulator and you have to practice, to build, to troubleshoots your networks. so you will grasp networks knowledge far better.
+
+it s my opinion. i would like to know your counter argument.
+
+Best regards",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+154,"There is no CCNA security, only a general CCNA.
+
+CCNP - Security exists, but it’s a much harder test
+
+Edit: as for the counter argument, it really comes down to the intended purpose. YES CCNA has better information and practice resources you can find and purchase, but the certification itself does not yield a noticeable difference in hireability in most security fields. If you are applying for network specific fields, yes it’s going to be a better cert I. The long run.
+
+However if the intended purpose is just learning networking information… there is no need to shell out hundreds of dollars just to learn when it’s free.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+155,"CompTIA network is enough yes. But CCNA will provide you better knowledge. so If you are perfeccionist, go with CCNA.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+156,"Honestly it’s an incredibly wide field, so if you want to target a certain path you have to have an idea what it is you’re wanting to do. Otherwise for generalist type positions you are looking at foundational things like Sec+, managerial like CISSP, etc. but the real winner for generalist positions are going to be experience in tech like help desk (for entry level) or actual experience in Securiryt (higher level positions)",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+157,"Until you’re employed, I’d stick with the CompTIA cert path (they’re generally the most cost effective of the recognized certifications), so CySA+ is probably next and will renew the others.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+158,"These kinds of posts are very generic and can’t be answered unless you provide more information. What kind of work are you looking to do? Do you want to be an analyst? Do you wanna build things and be an engineer? Do you want to focus on application security and do secure coding?
+
+Depending on what types of things interest you in cyber security, you can’t know what certification to go for next. The three certs you’ve already listed are a good foundation",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+159,"CySA+ would be a good next step for someone that has established a career in that area. It’s a generalized cert and you’ll find that the more you specialize in this field, the less these things matter",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+160,"Analyst is too vague, it more designates your entry level positions.
+
+Granted the titles are arbitrary and can vary by institution, but generally it is Analyst > Administrator > Engineer > Architect
+
+However you could be a SOC analyst, Risk Analyst, Threat Intelligence Analyst, etc.
+
+You want to look into various disciplines to find learning paths that interest you",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+161,"It really depends on what your interests are but your next step after Security+ might be CompTia CySA+. After that, you can step into more specialized certs like pentesting, cloud, or other specific areas.
+
+What's your work experience like? Have you broken into IT?",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+162,"So a biggest thing you will see about Security job listings are the years of experience. You'll see an ""entry level"" listing but you need 2+ years experience. What this is referring is IT experience.
+
+InfoSec itself isnt an entry level field. The good thing is, you have certs that are aimed at the foundations of IT. Im sure you can get a Help Desk position and work your way up from there. That's what I did.
+
+Now that you have a good understanding about Windows Operating Sytems, Networks and Security concepts through your certs, you should spin up some Virtual Machines with Virtual Box. You can even create your own Active Directory domain using images from Microsoft (Windows Server for AD and Windows 10/11 for client machines). Linux is a big plus too.
+
+Hope this info helps.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+163,"If you get Security+, most employers will accept that as having knowledge of both A+ and Network+. But go do your research.",unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+164,ICS2 has essentially a free entry level one. Just start there. It’s a good jump off point to Comptia N+ and S+,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+165,ISC2 CC cert isn't well known for entry jobs from what I have seen. I could be wrong on this though.,unsupported_cert_claim,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+166,"Fair point! I completely forgot that they are offering the first test take as a freebie. It's good to get you into ISC2 as I believe you get the same discounts as well. They can always become a candidate of ISC2 as well and get discounts too for other exams. There are multiple ways to go about this, but the problem is that there will always be money spent. The higher the cert, the more money you spend IMO... that's why I haven't gone for SANS certs yet... I would like to, but the fucking price though...",cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+167,"You’re already on the right path with A+Network+Security. After that, most people branch based on interest: CySA+ if you like defense/blue team, CEH if you want ethical hacking, or eventually CISSP once you’ve got experience. If you want something more structured with labs instead of just exam prep, Intellipaat’s Cyber Security Certification with IIT Roorkee is a solid option. It covers SIEM, cloud, ethical hacking, and maps directly to certs like CEH and Security+. The career services help balance out the cost compared to paying for every cert separately.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+168,"Skip the trifecta. I have no idea why people are recommending A+ anymore. A+ was for people back in like 2011-2013. It's not worth the salt anymore. CySA+ is what I recommend as it stands out more and covers a lot of material. Sec+ at the minimum paired with CCNA looks good, but if you want to stand out, CySA+ hands down.
+
+Edit: I have no idea why I am being downvoted, but it's most likely because I said, ""skip the trifecta""...
+
+I should explain more. What I mean about skipping the trifecta is not taking the A+ exam. I've only seen people mention the trifecta as A+, Net+, and Sec+. Reason why I am saying that CySA+ is a good choice to go after with no technical knowledge is to learn enough while studying, but also to showcase their drive to get into the field. I understand that people still think A+ should be done, but I have rarely seen a job that requires A+. Even then, A+ can be learned by just watching youtube with popular creators that don't do the ""YOU NEED TO DO THIS NOW"" crap.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+169,"It’s still a prerequisite for many jobs, so if you want to get hired somewhere with no experience it’s necessary in a lot of cases. Is the knowledge as useful? Debatable, but at the same time certs aren’t there to teach knowledge, it’s to assert knowledge.
+
+But yeah for security Sec+ will typically work. Cisco can be slipped if you’re not doing a network focus, but can only help really. Becomes more necessary for network focus though",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+170,CISSP And you will be the goat,cert_hype_or_gatekeeping,https://www.reddit.com/r/cybersecurity/comments/1l42nwr/best_certificate_path_for_cyber_security/
+171,"Sec+, CYSA+, CASP+. In that order.",unsupported_cert_claim,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+172,Many stuff in the fundamentals help you transition to the next id recommend getting the Network+ too,practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+173,"So would you say the trifecta, Linux+, then Cysa casp? What about pentest+ should that be before or after CYSA+/ CASP+",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+174,Well WGU and the compTIA roadmap both recommend CySa+ —> Pentest+,evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+175,Is CASP more advanced than CYSA?,evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+176,"Depends on what area of cyber you want to get into:
+
+GIAC certs ( numerous and ridiculously expensive from what I hear) if blue team is your thing. Their red team stuff might also be good, but haven't heard much feedback on it
+
+OSCP for red team
+
+CISSP if you want a more wholistic, management oriented perspective on the field
+
+GIAC if you want to go forensics
+
+CySA+ is ok and has some marketability; CASP+ I hear is challenging but doesn't hold the weight that CISSP does
+
+Any way you cut it, CompTIA isn't really your stepping stone into serious cybersecurity roles. Security+ is a great foundation, but beyond that you'll want to look elsewhere",evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+177,"I don't really know why CASP+ and the CISSP are being so often compared since the first is focusing way more on the technical aspect. Anyway, you're right that CISSP is ""the"" certification to have.",evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+178,"That's why they are compared. CompTIA is trying to position itself with CASP as the individual contributor/operations version of CISSP. There is enough domain overlap between the two for it to make sense to me, and it's also why both CASP and CISSP are DoD 8570 IAT level III certs, but CASP isn't on IAM level III.",evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+179,"https://pauljerimy.com/security-certification-roadmap/
+
+Check that out and make your own decisions based on where you want your career to go.
+
+Universally the CISSP or the OSCP are the best known and will get you the most interviews but there are some out there in the shadows that will get you way more $$$ and expose you to the real deep dark in security.",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+180,"This post is getting pretty stale, but I am really interested in this ""deep dark"" you mention (so interested I created a reddit account to make this comment, in fact). I would be fascinated to hear any more detail, what exactly are you referring to? Do you have any specific resources I could use/read to get a little bit more information?",unsupported_cert_claim,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+181,"I don't know anyone's qualifications and will not willingly steer people who could cause trouble for themselves into trouble. But a good place to start with the proverbial deep dark would be to learn about TOR and pursue investigating the dark web.
+
+Basically, the dark web is made up of networks that are themselves just private networks with controlled access. Usually/often via TOR.
+
+Back in the day we did something similar with closed or captive portals like AOL, Prodigy, Mustang BBS's, etc. if that example helps. Instead of an AOL disc or Prodigy client and dial up you now use a TOR client and access various TOR networks. I guess RSS could be another relative example except that RSS was readily accessed where a TOR node isn't.
+
+As for the actual 'deep dark' that depends on how far you follow the rabbit down the hole.
+
+I will caution if you are inexperienced to be very careful. Much like IRC if you have ever used that it can be a very unforgiving place. I have personally known someone who got mouthy on IRC (not me) ended up in the middle of a flame war that spilled over into real life. They were doxed and basically some group from IRC ran a train on them.
+
+Accessed their cameras in the house laptop, phone, security, etc. Sending them pics of themselves when they thought they were in the privacy of their own home. Signing them up for various disgusting types of media, filing change of address forms without their knowledge. Changing service providers for utilities and on and on and on. Basically, making their life a living hell for two years.
+
+If there is a piece of advice, I can offer it is to NOT piss people off on the internet. Sometimes it is just some weasel in his mother's basement playing dollies and hacker. Sometimes it is a real meathead that can find you IRL and pummel your ass. Or sometimes it is a whole group of people and when you get one mad you get a dozen mad.
+
+So, whatever you do, please take care and be a decent netizen. And DON""T do anything stupid.
+
+Apart from that have fun and learn a ton. Hopefully that will give you something to start with.
+
+Often, I run into people who know a hell of a lot more than I do on here so please forgive me if this is the case and the info I have just shared is useless. But as I said at the opening. I am not going to steer a noob to a carding site or something of that nature. Starting with TOR can be dangerous enough.
+
+Edit - Also look at some of the more advanced certs on the Roadmap I linked from Paul Jerimy. It is a fantastic resource and from that perspective you can click on the certs to get further info about them and then make your own judgements on what applies or doesn't related to the 'deep dark' as there are areas where a lot of students, new analysts, etc. will never get to in their careers. Some will be happy with being a blue team SOC analyst and stay there some will go red team and really dig deep. Some will get GSEC and stay there. It's all nuanced. But the cert map and TOR should give you enough to at least scare yourself or others.",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+182,So. Assuming you have some IT experience and you're looking to expand then I recommend BTL1/2 The hands on labs really go a long way. Hell even tryhackme has some great content there too (some might require the subscription) Aside from that I guess really any of the certs recommend would work too,practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+183,"Starting out would be Sec+. If you know absolutely nothing about computers but want to get into Cybersecurity, start with A+ then Network+ and Security+. Get Linux+ because chances are you’ll be operating on a Linux server and then CISSP but only after you meet the standards.",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+184,"Security+ is required for many US government and government contractor jobs, so it's a good starting point if you want those opportunities available.
+
+CISSP and OSCP are two of the most widely respected certs for people with more experience.",evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+185,Oscp or https://www.mosse-institute.com/certifications/mbt-certified-blue-teamer.html,unsupported_cert_claim,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+186,I noticed CISSP is mentioned by many. What about CISM vs CISSP for a project manager?,evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+187,"CISSP has more prestige, but CISM is well respected. It's not uncommon for IT PMs to have CISM over CISSP because it is easier to meet the domain requirements. PMP plus either CISM or CISSP almost always gets past the resume bots though.",evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+188,"Got pmp already, working on security+ and am already thinking about the next one. I thought ITIL foundation wouldn’t be bad to show the basic level, and cism or cissp next.
+
+I’m in electronic security so might not be able to satisfy the eligibility criteria. There’s a bit of overlap but not much",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+189,ITIL foundation doesn't do much for a PMP. You can try SSCP until you meet the qualifications for CISM or CISSP.,practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+190,"it's all about getting the interviews. I searched the linkedin for ""SSCP"" AND ""project manager"" and found zero positions, but ""ITIL"" AND ""project manager"" shows 3,536 results in Canada, jus for the last month.",evidence_based_comparison,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+191,Yea after the CompTIA ones get like ejpt and things like that,unsupported_cert_claim,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+192,"It depends on what you want (which path you want to follow)! There are positions, market and areas in CyberSec...",practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+193,What should the focus be for someone who has been a .NET programmer for 10+ years and looking to get into devsecops?,practical_cert_advice,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+194,"Network+, Security + , Pentest +, OSCP . This need to follow to become sucessfull in your cybersecurity",unsupported_cert_claim,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+195,"Can you elaborate on this?
+
+Because you're still trying to pass Net+ (not poking at you but curious why and where you came to this conclusion)",unsupported_cert_claim,https://www.reddit.com/r/CompTIA/comments/10dzlgv/best_certification_for_cybersecurity/
+196,"I wouldn't worry too much about what one you pick. Being able to show on your cv and during an interview that you can do one of these shows that you are capable of learning and able to do the other certs too (given time and money for the cert).
+
+This is also something you can highlight during an interview. Just be honest and open ""oh yeah, Microsoft gave a free exam voucher so I went for this one because I through it was interesting and it was a good experience for myself to understand how to study for a certification. This way I'm ready to take more in the future if an employee requires it"" or something along those lines",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1u8xzeq/best_microsoft_certification_for_cybersecurity/
+197,"Best for Overall Career Value: Azure Administrator Associate (AZ-104)Why it's the best: It is widely considered the foundational pillar for any cloud-based IT career. It proves you can actually run, secure, and scale cloud infrastructure day-to-day.Who it's for: Systems administrators, cloud engineers, and IT support professionals looking to move up.Average Salary: Globally averages around $110,000 USD",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1u8xzeq/best_microsoft_certification_for_cybersecurity/
+198,"Look, I'd actually push back a little on SC-300 being a cybersecurity cert. It's identity and access management, which is useful, but it skews more IAM admin than security analyst.
+
+Given you already have Security+, SC-200 is the move. It's directly tied to Microsoft Sentinel and Defender, which are what you'll actually touch in SOC roles. Hiring managers recognize it. And with a master's in software engineering, the technical depth won't be a wall for you.
+
+AZ-104 is solid infrastructure knowledge but it's not going to differentiate you in a security interview. SC-200. Use the voucher there.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1u8xzeq/best_microsoft_certification_for_cybersecurity/
+199,"Never ever get a vendor or brand specific certification unless a job you actively have requires it or you have a specific role in mind you know requires it. Certs in general only convey a baseline understanding of the minimum level of knowledge. The biggest value with certs is, you are personally motivated outside of work hours to complete knowledge based tasks in a manner that is sufficient to convey minimum understanding and knowledge.
+
+In your specific scenario, I would just pick something interesting. It can be a conversation point for your résumé, but at a minimum it shows you can get a certification on your own. With that in mind, picking a topic that’s realistic for your current capabilities that provides a challenge but isn’t impossible (that you will stick with) is the only requisite.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1u8xzeq/best_microsoft_certification_for_cybersecurity/
+200,Try hackthebox or tryhackme. This might help narrow down your interest in cyber.,practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1u8xzeq/best_microsoft_certification_for_cybersecurity/
+201,"My suggestion would be SC-200. Since you have Network+ and Security+, the skills this cert touches (SOC ops, threat hunting, incident response, and of course, Microsoft Sentinel) are really what companies are looking for in an entry-level cybersecurity position. SC-300 is good to do if you have an eye for Identity and Access Management, and AZ-104 is far more on the Azure administration side than security focused.
+
+The choice here is clearly on SC-200 as your initial venture into cybersecurity with the existing certs as prerequisites. In addition, remember to budget time on MS Learn's hands-on labs and Sentinel practice for additional proficiency with the tool after achieving the certification.",evidence_based_comparison,https://www.reddit.com/r/cybersecurity/comments/1u8xzeq/best_microsoft_certification_for_cybersecurity/
+202,"Depending on your intrests to be honest, You can take the AZ-104 but you may not be in a situation to utilize the information you learned there, it's of course beneficial for you and your resume, but always aim for what you love, so you'd attract the jobs that you will enjoy doing,
+
+Am currently eying the SC-100 even though I haven't done the previous ones, and I am a junior in the field, I just aim high when possible.",practical_cert_advice,https://www.reddit.com/r/cybersecurity/comments/1u8xzeq/best_microsoft_certification_for_cybersecurity/

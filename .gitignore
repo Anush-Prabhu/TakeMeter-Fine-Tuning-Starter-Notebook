@@ -1,0 +1,5 @@
+pdf_pages/
+__pycache__/
+*.pyc
+.takemeter-model/
+.DS_Store
